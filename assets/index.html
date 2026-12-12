@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0B1120">
+<title>पैरा हिसाब</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="app">
+  <header class="top">
+    <div class="logo"><span>₹</span></div>
+    <div class="tt"><h1 id="hTitle">पैरा हिसाब</h1><p id="hSub">—</p></div>
+    <button class="avatar" id="btnSet" aria-label="सेटिंग"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-2.9-1.2l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 4.6 15a2 2 0 1 1 0-4 1.7 1.7 0 0 0 1.2-2.9l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.7 1.7 0 0 0 11 4.6a2 2 0 1 1 4 0 1.7 1.7 0 0 0 2.9 1.2l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.7 1.7 0 0 0 21 11a2 2 0 1 1 0 4z"/></svg></button>
+  </header>
+
+  <section class="screen" id="screen-home">
+    <div class="scroll">
+      <div class="hero" id="hero">
+        <div class="glow"></div>
+        <div class="eyebrow">आज का फ़ैसला</div>
+        <div class="verdict" id="verdict">—</div>
+        <div class="sub" id="verdictSub">—</div>
+        <div class="chips">
+          <span class="chip gold" id="chipEqual">—</span>
+          <span class="chip" id="chipGap">—</span>
+        </div>
+      </div>
+
+      <div class="pair">
+        <div class="mini">
+          <div class="lab">सीधा बेचना</div>
+          <div class="val g" id="miniDirect">—</div>
+          <div class="bar"><span class="g" id="barDirect"></span></div>
+          <div class="note" id="noteDirect">—</div>
+        </div>
+        <div class="mini">
+          <div class="lab">स्टॉक करके</div>
+          <div class="val w" id="miniStock">—</div>
+          <div class="bar"><span class="w" id="barStock"></span></div>
+          <div class="note" id="noteStock">—</div>
+        </div>
+      </div>
+
+      <div class="sec"><h2>एक नज़र में</h2><a data-goto="compare">पूरा हिसाब ›</a></div>
+      <div class="kn">
+        <div class="k"><div class="t">प्रति बोरी मुनाफ़ा</div><div class="row"><span class="v1" id="k1a">—</span><span class="v2" id="k1b">—</span></div><div class="lbl"><span>सीधा</span><span>स्टॉक</span></div></div>
+        <div class="k"><div class="t">प्रति ट्रिप मुनाफ़ा</div><div class="row"><span class="v1" id="k2a">—</span><span class="v2" id="k2b">—</span></div><div class="lbl"><span>सीधा</span><span>स्टॉक</span></div></div>
+        <div class="k"><div class="t">ब्रेक-ईवन rate</div><div class="row"><span class="v1" id="k3a">—</span><span class="v2" id="k3b">—</span></div><div class="lbl"><span>सीधा</span><span>स्टॉक</span></div></div>
+        <div class="k"><div class="t">मुनाफ़ा % (खर्च पर)</div><div class="row"><span class="v1" id="k4a">—</span><span class="v2" id="k4b">—</span></div><div class="lbl"><span>सीधा</span><span>स्टॉक</span></div></div>
+      </div>
+
+      <div class="card week">
+        <div class="wl">हफ्ते में <b id="wkTrips">2</b> सीधा ट्रिप vs एक स्टॉक चक्र</div>
+        <div class="wv">
+          <span class="v1" id="wkDirect">—</span>
+          <span class="v2" id="wkStock">—</span>
+        </div>
+        <div class="wl2"><span>सीधा बेचना</span><span>स्टॉक करके</span></div>
+      </div>
+
+      <div class="tip" data-goto="log">
+        <div class="ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#F6C453" stroke-width="2" stroke-linecap="round"><path d="M8 6h11"/><path d="M8 12h11"/><path d="M8 18h11"/><path d="M4 6h.01"/><path d="M4 12h.01"/><path d="M4 18h.01"/></svg></div>
+        <p>हर असली ट्रिप ट्रिप लॉग में भरो — महीने का कुल मुनाफ़ा अपने आप जुड़ जाएगा।</p><span class="arw">›</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen" id="screen-compare">
+    <div class="scroll">
+      <div class="seg" id="cmpSeg"><div class="on" data-cmp="overview">एक नज़र में</div><div data-cmp="rate">rate बदले तो</div></div>
+
+      <div id="cmpOverview">
+        <div class="card" style="padding:12px;margin-top:10px">
+          <div class="barhead"><span>सीधा बेचना</span><span class="pos" id="ovDirectVal">—</span></div>
+          <div class="bar"><span class="g" id="ovBarDirect"></span></div>
+          <div class="barhead" style="margin-top:12px"><span id="ovStockLabel">स्टॉक करके</span><span class="gold" id="ovStockVal">—</span></div>
+          <div class="bar"><span class="w" id="ovBarStock"></span></div>
+          <div class="barfoot" id="ovFoot">—</div>
+        </div>
+        <div class="tbl" id="cmpTable"></div>
+        <div class="sec"><h2>महीने में ट्रिप vs एक स्टॉक चक्र</h2></div>
+        <div class="tbl tbl4" id="monthTable"></div>
+        <div class="sec"><h2>स्टॉक में पैसा कितने दिन फँसा</h2></div>
+        <div class="tbl tbl4" id="daysTable"></div>
+      </div>
+
+      <div id="cmpRate" hidden>
+        <div class="card" style="padding:12px;margin-top:10px">
+          <div class="barhead"><span>अभी का बिक्री rate</span><span class="gold" id="rateNow">—</span></div>
+          <div class="barfoot" style="border:0;padding-top:6px" id="rateHint">—</div>
+        </div>
+        <div class="tbl tbl4" id="rateTable"></div>
+        <div class="sec"><h2>बोरी कम हो जाए तो (स्टॉक)</h2></div>
+        <div class="tbl tbl4" id="boriTable"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen" id="screen-inputs">
+    <div class="scroll">
+      <div class="note-strip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#7FE0B0" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01"/><path d="M11 12h1v4h1"/></svg><span>यहाँ एक ही जगह भरो — होम, तुलना और लॉग अपने आप बदल जाएंगे।</span></div>
+      <div id="inputGroups"></div>
+      <div class="cta" data-goto="home">हिसाब देखो</div>
+    </div>
+  </section>
+
+  <section class="screen" id="screen-log">
+    <div class="scroll" style="padding-bottom:96px">
+      <div class="total">
+        <div class="lab">अब तक कुल मुनाफ़ा</div>
+        <div class="big" id="logTotal">—</div>
+        <div class="meta"><span><b id="logTrips">0</b> ट्रिप</span><span><b id="logBori">0</b> बोरी</span><span id="logAvgWrap">औसत <b id="logAvg">—</b>/ट्रिप</span></div>
+      </div>
+      <div class="chips" id="logChips"></div>
+      <div class="sec"><h2 id="logTitle">सारी ट्रिप</h2><a id="logAdd">नया +</a></div>
+      <div id="tripList"></div>
+      <div class="card bd" id="logBreak" hidden></div>
+      <div class="card empty" id="logEmpty" hidden>
+        <div class="e1">अभी कोई ट्रिप नहीं</div>
+        <div class="e2">जो ट्रिप हो, नीचे "नई ट्रिप" दबाकर एक लाइन में भर दो।</div>
+      </div>
+    </div>
+    <div class="fab" id="fabAdd"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#04140C" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg>नई ट्रिप</div>
+  </section>
+
+  <nav class="nav">
+    <div class="it on" data-tab="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg><span>होम</span></div>
+    <div class="it" data-tab="compare"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/></svg><span>तुलना</span></div>
+    <div class="it" data-tab="inputs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h10"/><path d="M18 7h2"/><circle cx="16" cy="7" r="2"/><path d="M4 17h4"/><path d="M12 17h8"/><circle cx="10" cy="17" r="2"/></svg><span>आंकड़े</span></div>
+    <div class="it" data-tab="log"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 4h11l3 3v13H5z"/><path d="M8 9h8"/><path d="M8 13h8"/><path d="M8 17h5"/></svg><span>ट्रिप लॉग</span></div>
+  </nav>
+</div>
+
+<div class="sheet-wrap" id="tripSheet" hidden>
+  <div class="scrim" data-close="1"></div>
+  <div class="sheet">
+    <div class="sh-head"><h3 id="tripTitle">नई ट्रिप</h3><button class="x" data-close="1">✕</button></div>
+    <div class="sh-body">
+      <div class="seg" id="tripType" style="margin-bottom:12px"><div class="on" data-type="direct">सीधा बेचा</div><div data-type="stock">स्टॉक करके</div></div>
+      <div class="row2">
+        <label class="f"><span>तारीख</span><input type="date" id="tDate"></label>
+        <label class="f"><span>बोरी</span><input type="number" inputmode="numeric" id="tBori" placeholder="80"></label>
+      </div>
+      <div class="row2">
+        <label class="f"><span>खरीद rate ₹/बोरी</span><input type="number" inputmode="decimal" id="tBuy" placeholder="60"></label>
+        <label class="f"><span>बिक्री rate ₹/बोरी</span><input type="number" inputmode="decimal" id="tSell" placeholder="180"></label>
+      </div>
+      <div class="grp-mini">
+        <div class="gh">खरीद वाली ट्रिप</div>
+        <div class="row2" style="padding:0 10px 10px">
+          <label class="f"><span>डीज़ल ₹</span><input type="number" inputmode="decimal" id="tDb" placeholder="0"></label>
+          <label class="f"><span>लेबर ₹</span><input type="number" inputmode="decimal" id="tLb" placeholder="0"></label>
+        </div>
+      </div>
+      <div class="grp-mini">
+        <div class="gh">बेचने वाली ट्रिप <small>· सिर्फ स्टॉक में</small></div>
+        <div class="row2" style="padding:0 10px 10px">
+          <label class="f"><span>डीज़ल ₹</span><input type="number" inputmode="decimal" id="tDs" placeholder="0"></label>
+          <label class="f"><span>लेबर ₹</span><input type="number" inputmode="decimal" id="tLs" placeholder="0"></label>
+        </div>
+      </div>
+      <div class="row2">
+        <label class="f"><span>किराया ₹</span><input type="number" inputmode="decimal" id="tRent" placeholder="0"></label>
+        <label class="f"><span>अन्य ₹</span><input type="number" inputmode="decimal" id="tOther" placeholder="0"></label>
+      </div>
+      <label class="f full"><span>नोट (चाहो तो)</span><input type="text" id="tNote" placeholder="जैसे: रामू की गाड़ी, मंडी"></label>
+      <div class="calc" id="tripCalc">—</div>
+    </div>
+    <div class="sh-foot">
+      <button class="btn ghost" id="tripDelete" hidden>मिटाओ</button>
+      <button class="btn primary" id="tripSave">सेव करो</button>
+    </div>
+  </div>
+</div>
+
+<div class="sheet-wrap" id="setSheet" hidden>
+  <div class="scrim" data-close="1"></div>
+  <div class="sheet">
+    <div class="sh-head"><h3>सेटिंग</h3><button class="x" data-close="1">✕</button></div>
+    <div class="sh-body">
+      <div class="row2">
+        <label class="f"><span>बोरी/पैकिंग ₹</span><input type="number" inputmode="decimal" id="sBag" placeholder="0"></label>
+        <label class="f"><span>अन्य खर्च ₹</span><input type="number" inputmode="decimal" id="sMisc" placeholder="0"></label>
+      </div>
+      <div class="row2">
+        <label class="f"><span>हफ्ते में सीधा ट्रिप</span><input type="number" inputmode="numeric" id="sWeek" placeholder="2"></label>
+        <label class="f"><span>स्टॉक में दिन</span><input type="number" inputmode="numeric" id="sDays" placeholder="30"></label>
+      </div>
+      <div class="hint">ये दोनों सिर्फ हिसाब दिखाने के लिए हैं — स्टॉक का मुनाफ़ा कितने दिन में आया, और हफ्ते में कितनी सीधा ट्रिप हो सकती हैं।</div>
+      <div class="hint" id="appInfo" style="text-align:center;margin-top:4px">पैरा हिसाब v1.0<br><b style="color:#F6C453;letter-spacing:.3px">Made by Vishal</b></div>
+    </div>
+    <div class="sh-foot"><button class="btn ghost" id="setClose">बंद करो</button></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
